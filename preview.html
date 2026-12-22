@@ -1,0 +1,314 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TechSpark 2027</title>
+
+<style>
+/* EDIT ZONE 1: COLOURS AND FONTS */
+:root {
+  --main-color: #4C1D95;
+  --background-color: #F5F3FF;
+  --accent-color: #BE185D;
+  --text-color: #1F2937;
+  --heading-font: "Trebuchet MS", sans-serif;
+  --body-font: Verdana, sans-serif;
+  --corner: 12px;
+
+  /* EDIT ZONE 2: ANIMATION */
+  --fade-time: 0.8s;
+  --fade-distance: 40px;
+  --hover-time: 0.3s;
+  --hover-lift: -8px;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--background-color);
+  color: var(--text-color);
+  font-family: var(--body-font);
+  line-height: 1.6;
+}
+
+header {
+  background: var(--main-color);
+  color: white;
+  padding: 18px;
+  position: sticky;
+  top: 0;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+nav a { color: white; text-decoration: none; }
+
+section {
+  padding: 55px 8%;
+  text-align: center;
+}
+
+h1, h2, h3 { font-family: var(--heading-font); }
+
+.hero {
+  background: var(--main-color);
+  color: white;
+  padding: 90px 15px;
+}
+
+.hero h1 { font-size: 42px; }
+
+.button {
+  display: inline-block;
+  background: var(--accent-color);
+  color: white;
+  padding: 12px 25px;
+  border-radius: var(--corner);
+  text-decoration: none;
+  margin-top: 15px;
+}
+
+.event-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: var(--corner);
+  transition: transform var(--hover-time);
+}
+
+.card:hover {
+  transform: translateY(var(--hover-lift));
+}
+
+.timeline {
+  max-width: 600px;
+  margin: auto;
+}
+
+.timeline p {
+  background: white;
+  padding: 15px;
+  border-left: 5px solid var(--accent-color);
+  text-align: left;
+}
+
+details {
+  background: white;
+  padding: 15px;
+  margin: 12px auto;
+  max-width: 650px;
+  border-radius: var(--corner);
+  text-align: left;
+}
+
+summary {
+  cursor: pointer;
+  font-weight: bold;
+  color: var(--main-color);
+}
+
+footer {
+  background: var(--main-color);
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(var(--fade-distance));
+  transition: opacity var(--fade-time), transform var(--fade-time);
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media(max-width:600px) {
+  .hero h1 { font-size: 30px; }
+  nav { justify-content: center; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER SECTION -->
+<header>
+<nav>
+<strong>⚡ TechSpark 2027</strong>
+<div>
+<a href="#home">Home</a> |
+<a href="#about">About</a> |
+<a href="#events">Events</a> |
+<a href="#schedule">Schedule</a> |
+<a href="#faqs">FAQs</a> |
+<a href="#contact">Contact</a>
+</div>
+</nav>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+<h1>One day. Five events. Endless ideas.</h1>
+<p>Welcome to TechSpark 2027!</p>
+<p>📅 20 February 2027 | 9 AM</p>
+<p>📍 College Main Auditorium</p>
+
+<h2 id="countdown">Loading countdown...</h2>
+
+<a href="#events" class="button">View Events</a>
+</section>
+
+<!-- ABOUT SECTION -->
+<section id="about" class="reveal">
+<h2>About TechSpark</h2>
+<p>
+TechSpark 2027 is a college technology festival.
+It brings students together to explore technology,
+show creativity and enjoy exciting competitions.
+</p>
+</section>
+
+<!-- EVENTS SECTION -->
+<section id="events" class="reveal">
+<h2>Our Events</h2>
+
+<div class="event-grid">
+<div class="card">
+<h3>💻 Coding Contest</h3>
+<p>Show your programming skills.</p>
+</div>
+
+<div class="card">
+<h3>🧠 Quiz</h3>
+<p>Test your knowledge.</p>
+</div>
+
+<div class="card">
+<h3>🎨 Poster Design</h3>
+<p>Show your creativity.</p>
+</div>
+
+<div class="card">
+<h3>🛠️ Project Expo</h3>
+<p>Present your projects.</p>
+</div>
+
+<div class="card">
+<h3>🎮 Gaming</h3>
+<p>Enjoy gaming challenges.</p>
+</div>
+</div>
+</section>
+
+<!-- SCHEDULE SECTION -->
+<section id="schedule" class="reveal">
+<h2>Event Schedule</h2>
+
+<div class="timeline">
+<p>🕘 9 AM – Inauguration</p>
+<p>🕙 10 AM – Events begin</p>
+<p>🕐 1 PM – Lunch</p>
+<p>🕑 2 PM – Finals</p>
+<p>🕓 4 PM – Prize distribution</p>
+</div>
+</section>
+
+<!-- FAQ SECTION -->
+<section id="faqs" class="reveal">
+<h2>Frequently Asked Questions</h2>
+
+<details>
+<summary>When is TechSpark 2027?</summary>
+<p>20 February 2027 at 9 AM.</p>
+</details>
+
+<details>
+<summary>Where is the event?</summary>
+<p>College Main Auditorium.</p>
+</details>
+
+<details>
+<summary>What events are available?</summary>
+<p>Coding Contest, Quiz, Poster Design, Project Expo and Gaming.</p>
+</details>
+</section>
+
+<!-- CONTACT SECTION -->
+<section id="contact" class="reveal">
+<h2>Contact Us</h2>
+<p>📍 College Main Auditorium</p>
+<p>Contact details: Add details here</p>
+</section>
+
+<!-- FOOTER SECTION -->
+<footer>
+<p>⚡ TechSpark 2027</p>
+<p>One day. Five events. Endless ideas.</p>
+<p>© 2027 TechSpark</p>
+</footer>
+
+<script>
+// EDIT ZONE 3: SETTINGS
+const FADE_START = 0.2;
+const EVENT_DATE = "2027-02-20T09:00:00";
+
+// Countdown
+function updateCountdown() {
+  const now = new Date().getTime();
+  const distance = new Date(EVENT_DATE).getTime() - now;
+
+  if (distance <= 0) {
+    document.getElementById("countdown").innerHTML =
+      "The event has started!";
+    clearInterval(timer);
+    return;
+  }
+
+  const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+  const hours = Math.floor((distance / (1000 * 60 * 60)) % 24);
+  const minutes = Math.floor((distance / (1000 * 60)) % 60);
+  const seconds = Math.floor((distance / 1000) % 60);
+
+  document.getElementById("countdown").innerHTML =
+    days + " Days : " + hours + " Hours : " +
+    minutes + " Minutes : " + seconds + " Seconds";
+}
+
+updateCountdown();
+const timer = setInterval(updateCountdown, 1000);
+
+// Scroll animation
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add("visible");
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: FADE_START });
+
+document.querySelectorAll(".reveal").forEach(section => {
+  observer.observe(section);
+});
+</script>
+
+</body>
+</html>
